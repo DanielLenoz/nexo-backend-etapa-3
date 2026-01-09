@@ -1,0 +1,9 @@
+#!/bin/sh
+'''exec' "/home/daniellenoz/Documentos/politecnico-subamericana/tercer 3/Backend Lenguaje de Programación/nexo-backend-etapa-1/.venv/bin/python3" "$0" "$@"
+' '''
+import sys
+from alembic.config import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())

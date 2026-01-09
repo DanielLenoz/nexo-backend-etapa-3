@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+SQLAlchemy
+alembic
+python-dotenv
+
+PyMySQL
+cryptography
+argon2-cffi
+PyJWT
